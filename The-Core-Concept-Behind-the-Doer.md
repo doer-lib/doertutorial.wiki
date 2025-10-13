@@ -1,6 +1,6 @@
 # The Core Concept Behind the Doer Annotation Processing Library
 
-[todo: link to youtube video](url)
+[YouTube: The Core Concept Behind the Doer Library](https://youtu.be/KIhQfMMAUf0)
 
 Backend systems usually need to make a lot of calls to external services. Processing single business operation may require several calls. For example, to process a purchase order, the backend may need to call an inventory system, a payment provider, and a delivery service. And these calls should be made in the correct.
 
