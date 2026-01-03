@@ -1,5 +1,7 @@
 # Episode 3: How to Read a Doer Diagram
 
+[YouTube: How to Read a Doer Diagram](https://youtu.be/WQR9Y11LRJ4)
+
 When you develop a backend system using the Doer library, on every buid, it generates `doer.dot` file, which you can render as a Doer Diagram. The diagram is easy to understand, but it’s not UML or other standard notation, so let me explain what the Doer diagram shows.
 
 Do you remember how Doer methods are invoked?
